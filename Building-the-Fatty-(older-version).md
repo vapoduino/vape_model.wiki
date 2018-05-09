@@ -43,3 +43,5 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 11. Cut out a 80mm x 40mm piece of plywood as a cover for the bottom
 12. Drill 4 holes in the corner to screw it on
 13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
+
+![asdasd](https://blog.nerdsho.me/wp-content/uploads/2017/10/IMG_20171004_173206.jpg)
