@@ -54,7 +54,7 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 ![step 10](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_10.png)
 11. Cut out a 80mm x 40mm piece of plywood as a cover for the bottom. Dry fit the plywood on the bottom and drill 4 holes in the corners through the plywood and into the body to screw it on.
 ![step 11](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_11.png)
-12. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
+12. Drill a small hole from the top to the electronics bay to fit the LED.
 ![step 12](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_12.png)
-
+13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
 ![Fitted Mesh](https://github.com/acidg/vapoduino_fatty/raw/master/images/mesh.jpg)
