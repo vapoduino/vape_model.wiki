@@ -1,12 +1,12 @@
 # Partlist
-When prototyping I usually am using recycled parts from dead electronics devices. That's why you may be able to rebuild the fatty vaporizer for very cheap.
+I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts from dead electronics devices. That's why it looks rather "hacked together", but on the other side you may be able to rebuild the fatty vaporizer for very cheap.
 
 ## Case parts
 * Piece of hard wood (oak, beech, ...)
 * Acrylic glass (Plexiglass or other) or window glas (more difficult to cut and drill, but more heat resistant)
 * Screws and a washer for the glas
-* Plywood for the bottom
-* Thin nails for holding the heating wires
+* 3mm Plywood for the bottom cover
+* 2mm nails for holding the heating wires
 * Stainless steel mesh (opening ~200µm, e.g. from a reusable coffee filter)
 * Metall or glas pipe for the mouthpiece
 * Nichrome wire (the thinner the better)
@@ -21,6 +21,7 @@ When prototyping I usually am using recycled parts from dead electronics devices
 * Tiny LED and resistor for 3.3V
 * Nichrome wire (the thinner the better)
 * Some kind of power connectors capable of delivering 10A (e.g. 5mm connectors found in laptops)
+* One small push button
 * Wires of varying thickness and length
 
 ## Optional stuff
@@ -29,4 +30,16 @@ When prototyping I usually am using recycled parts from dead electronics devices
 * 4 pin connector for programming and debugging the arduino in the closed case
 
 # Building the case
-Get your piece of hard wood and cut it to about 8cm x 4cm x 2,5cm
+1. Get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
+2. Drill a hole for the heating chamber with a diameter of about 25mm and a depth of 10mm.
+3. Drill another hole concentric to the first one but a little smaller, leaving an edge of about 1mm. This will later connect the heating chamber with the herbs chamber.
+4. On the same side, drill several holes for the electronics bay and remove wood with a chisel, until you got a bay, which fits all the electronic components.
+5. Drill a small hole through the center of the two holes for reference.
+6. Turn the piece on the other side and drill another hole, also with a diameter of 25mm, using the reference hole from the previous step as a center. Be careful not to drill all the way through, because we will need the remaining edge for holding the mesh later on.
+7. Drill one hole for the mouthpiece with a diameter of about 3mm on the front.
+8. Use a bigger drill bit to extend the hole to fit your mouthpiece, but this time do not drill all the way through.
+9. Use a 2mm bit for drilling the air holes under the mouthpiece. Drill all the way through the heating chamber until you reach the electronics bay. The holes connecting the heating chamber and the electronics bay will be used to hold the nails for the heating wire.
+10. Use a saw and a chisel to cut out a slot for the power plug on the back of the electronics bay.
+11. Cut out a 80mm x 40mm piece of plywood as a cover for the bottom
+12. Drill 4 holes in the corner to screw it on
+13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
