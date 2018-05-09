@@ -45,18 +45,18 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 6. Turn the piece on the other side and drill another hole, also with a diameter of 25mm, using the reference hole from the previous step as a center. Be careful not to drill all the way through, because we will need the remaining edge for holding the mesh later on.
 ![step 6](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_06.gif)
 7. Drill one hole for the mouthpiece with a diameter of about 3mm on the front.
-![step 7](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_07.jpg)
+![step 7](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_07.png)
 8. Use a bigger drill bit to extend the hole to fit your mouthpiece, but this time do not drill all the way through.
-![step 8](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_08.jpg)
+![step 8](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_08.png)
 9. Use a 2mm bit for drilling the air holes under the mouthpiece. Drill all the way through the heating chamber until you reach the electronics bay. The holes connecting the heating chamber and the electronics bay will be used to hold the nails for the heating wire.
-![step 9](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_09.jpg)
+![step 9](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_09.png)
 10. Use a saw and a chisel to cut out a slot for the power plug on the back of the electronics bay.
-![step 10](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_10.jpg)
+![step 10](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_10.png)
 11. Cut out a 80mm x 40mm piece of plywood as a cover for the bottom.
-![step 11](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_11.jpg)
+![step 11](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_11.png)
 12. Dry fit the plywood on the bottom and drill 4 holes in the corners through the pywood and into the body to screw it on.
-![step 12](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_12.jpg)
+![step 12](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_12.png)
 13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
-![step 13](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_13.jpg)
+![step 13](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_13.png)
 
 ![Fitted Mesh](https://github.com/acidg/vapoduino_fatty/raw/master/images/mesh.jpg)
