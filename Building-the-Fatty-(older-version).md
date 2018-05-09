@@ -1,4 +1,4 @@
-![asdasd](https://github.com/acidg/vapoduino_fatty/raw/master/fatty.jpg)
+![Fatty](https://github.com/acidg/vapoduino_fatty/raw/master/images/fatty.jpg)
 
 # Partlist
 I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts from dead electronics devices. That's why it looks rather "hacked together", but on the other side you may be able to rebuild the fatty vaporizer for very cheap.
@@ -46,4 +46,4 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 12. Dry fit the plywood on the bottom and drill 4 holes in the corners through the pywood and into the body to screw it on
 13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
 
-![asdasd](https://github.com/acidg/vapoduino_fatty/raw/master/mesh.jpg)
+![Fitted Mesh](https://github.com/acidg/vapoduino_fatty/raw/master/images/mesh.jpg)
