@@ -33,17 +33,17 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 
 # Building the case
 1. For the body, get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
-![step 1](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_01.jpg)
+![step 1](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_01.png)
 2. Drill a hole for the heating chamber with a diameter of about 25mm and a depth of 10mm.
-![step 2](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_02.jpg)
+![step 2](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_02.png)
 3. Drill another hole concentric to the first one but a little smaller, leaving an edge of about 1mm. This will later connect the heating chamber with the herbs chamber.
-![step 3](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_03.jpg)
+![step 3](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_03.png)
 4. On the same side, remove wood with a chisel, until you got a bay, which fits all the electronic components. I used a drill beforehand and drilled several holes where the bay should be to get rid of most of the wood and then did the edges with a chisel.
-![step 4](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_04.jpg)
+![step 4](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_04.png)
 5. Drill a small hole through the center of the two holes for reference.
-![step 5](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_05.jpg)
+![step 5](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_05.png)
 6. Turn the piece on the other side and drill another hole, also with a diameter of 25mm, using the reference hole from the previous step as a center. Be careful not to drill all the way through, because we will need the remaining edge for holding the mesh later on.
-![step 6](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_06.jpg)
+![step 6](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_06.gif)
 7. Drill one hole for the mouthpiece with a diameter of about 3mm on the front.
 ![step 7](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_07.jpg)
 8. Use a bigger drill bit to extend the hole to fit your mouthpiece, but this time do not drill all the way through.
