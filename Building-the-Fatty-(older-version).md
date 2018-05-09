@@ -1,3 +1,5 @@
+![asdasd](https://github.com/acidg/vapoduino_fatty/raw/master/fatty.jpg)
+
 # Partlist
 I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts from dead electronics devices. That's why it looks rather "hacked together", but on the other side you may be able to rebuild the fatty vaporizer for very cheap.
 
@@ -30,7 +32,7 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 * 4 pin connector for programming and debugging the arduino in the closed case
 
 # Building the case
-1. Get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
+1. For the body, get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
 2. Drill a hole for the heating chamber with a diameter of about 25mm and a depth of 10mm.
 3. Drill another hole concentric to the first one but a little smaller, leaving an edge of about 1mm. This will later connect the heating chamber with the herbs chamber.
 4. On the same side, drill several holes for the electronics bay and remove wood with a chisel, until you got a bay, which fits all the electronic components.
@@ -41,7 +43,7 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 9. Use a 2mm bit for drilling the air holes under the mouthpiece. Drill all the way through the heating chamber until you reach the electronics bay. The holes connecting the heating chamber and the electronics bay will be used to hold the nails for the heating wire.
 10. Use a saw and a chisel to cut out a slot for the power plug on the back of the electronics bay.
 11. Cut out a 80mm x 40mm piece of plywood as a cover for the bottom
-12. Drill 4 holes in the corner to screw it on
+12. Dry fit the plywood on the bottom and drill 4 holes in the corners through the pywood and into the body to screw it on
 13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
 
-![asdasd](https://github.com/acidg/vapoduino_fatty/raw/master/fatty.jpg)
+![asdasd](https://github.com/acidg/vapoduino_fatty/raw/master/mesh.jpg)
