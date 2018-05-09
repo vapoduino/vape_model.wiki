@@ -58,3 +58,4 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 ![step 12](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_12.png)
 13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
 ![Fitted Mesh](https://github.com/acidg/vapoduino_fatty/raw/master/images/mesh.jpg)
+14. Cut two pieces of the mesh. A rectangular one should fit over the hole from the herbs chamber to the mouthpiece and a circular one is put from the top over the heating chamber to keep herbs from falling down. You can see the meshes in the picture of the previous step.
