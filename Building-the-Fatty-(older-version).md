@@ -38,7 +38,7 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 ![step 2](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_02.jpg)
 3. Drill another hole concentric to the first one but a little smaller, leaving an edge of about 1mm. This will later connect the heating chamber with the herbs chamber.
 ![step 3](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_03.jpg)
-4. On the same side, remove wood with a chisel, until you got a bay, which fits all the electronic components. I used a drill beforehand to drill several holes to get rid of most of the wood and then did the edges with a chisel.
+4. On the same side, remove wood with a chisel, until you got a bay, which fits all the electronic components. I used a drill beforehand and drilled several holes where the bay should be to get rid of most of the wood and then did the edges with a chisel.
 ![step 4](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_04.jpg)
 5. Drill a small hole through the center of the two holes for reference.
 ![step 5](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_05.jpg)
