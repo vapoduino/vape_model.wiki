@@ -16,7 +16,7 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 ## Electronic parts
 * Arduino  Pro mini or equivalent clone
 * PT100 Temperature sensor (like [this one](https://www.ebay.com/itm/290337098394), withstanding 500°C)
-* MAX31865: you can buy a breakout-board, or use a self-made PCB from [https://github.com/acidg/vapoduino_fatty](my eagle files) and free chip samples from Maxim ;)
+* MAX31865: you can buy a breakout-board, or use a self-made PCB from [my eagle files](https://github.com/acidg/vapoduino_fatty) and free chip samples from Maxim ;)
 * 3.3V Voltage regulator (e.g. LM1117)
 * Logic level mosfet capable of switching min. 10A@3.3V Gate-Source Voltage (e.g. IRL-3803 or IRF3708)
 * Several resistors and capacitors (see schematics)
