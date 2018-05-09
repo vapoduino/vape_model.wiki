@@ -16,7 +16,7 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 * Nichrome wire (the thinner the better)
 
 ## Electronic parts
-* Arduino  Pro mini or equivalent clone
+* Arduino  Pro mini 16MHz or equivalent clone. I am running it on 3.3V, because the MAX31865 does not work with 5V.
 * PT100 Temperature sensor (like [this one](https://www.ebay.com/itm/290337098394), withstanding 500°C)
 * MAX31865: you can buy a breakout-board, or use a self-made PCB from [my eagle files](https://github.com/acidg/vapoduino_fatty) and free chip samples from Maxim ;)
 * 3.3V Voltage regulator (e.g. LM1117)
