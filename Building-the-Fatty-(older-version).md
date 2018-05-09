@@ -44,4 +44,4 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 12. Drill 4 holes in the corner to screw it on
 13. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
 
-![asdasd](https://raw.githubusercontent.com/acidg/vape_model/master/images/vape_wiring.jpg)
+![asdasd](https://github.com/acidg/vapoduino_fatty/raw/master/fatty.jpg)
