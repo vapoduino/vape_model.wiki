@@ -27,3 +27,6 @@ When prototyping I usually am using recycled parts from dead electronics devices
 * Vibration motor and small logic level mosfet for driving
 * HC-05 Bluetooth module (or a newer model) for bluetooth capabilites
 * 4 pin connector for programming and debugging the arduino in the closed case
+
+# Building the case
+Get your piece of hard wood and cut it to about 8cm x 4cm x 2,5cm
