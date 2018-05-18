@@ -66,11 +66,12 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 
 ## Building the circuit
 The complete schematics look like this:
-![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/schematic.svg?sanitize=true)
+![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)
 The circuit can be dividit in different sections:
+![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)
 
 ### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=+) Voltage Regulation
 
 ### ![Heat Control](https://placehold.it/15/ff0000/000000?text=+) Heat Control
 
-### ![Voltage Sensing](https://placehold.it/15/5a56ff/123456?text=+) Heat Control
+### ![Voltage Sensing](https://placehold.it/15/5a56ff/123456?text=+) Voltage Sensing
