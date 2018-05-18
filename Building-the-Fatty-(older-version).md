@@ -72,3 +72,5 @@ The circuit can be dividit in different sections:
 ### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=+) Voltage Regulation
 
 ### ![Heat Control](https://placehold.it/15/ff0000/000000?text=+) Heat Control
+
+### ![Voltage Sensing](https://placehold.it/15/5a56ff/123456?text=+) Heat Control
