@@ -66,5 +66,5 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 
 ## Building the circuit
 The complete schematics look like this:
-![Schematics](https://github.com/acidg/vapoduino_fatty/raw/master/schematics.svg)
+![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/schematic.svg?sanitize=true)
 TODO
