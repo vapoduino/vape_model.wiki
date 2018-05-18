@@ -69,4 +69,4 @@ The complete schematics look like this:
 ![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/schematic.svg?sanitize=true)
 The circuit can be dividit in different sections:
 
-# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Blabla`
+# ![Blabla](https://placehold.it/15/fbfa1c/000000?text=+) `Blabla`
