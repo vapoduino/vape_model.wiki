@@ -39,14 +39,24 @@ The complete schematics look like this:
 The circuit can be dividit in different sections:
 ![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)
 
-### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=+) Voltage Regulation
-This section converts the input voltage coming from the battery into regulated 3.3V for the Arduino and the MAX31865. The MAX31865 can only be operated with 3.3V! As a regulator, I am using a 
+### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=asdasdasd) Voltage Regulation
+This section converts the input voltage coming from the battery into regulated 3.3V for the Arduino and the MAX31865. The MAX31865 can only be operated with 3.3V! As a regulator, any positive 3.3V regulator capable of delivering 200mA and an input voltage of at least 13V can be used (e.g. the 3.3V version of LM1117).
 
 ### ![Heat Control](https://placehold.it/15/ff0000/000000?text=+) Heat Control
-This section consists of the heating wire, the logic level mosfet (e.g. IRL-3803 or IRF3708) and two resistors: 
+This section consists of the heating wire, the logic level mosfet (e.g. IRL-3803 or IRF3708) and two resistors:
+R3 with 220 Ohms prevents the Arduino's gate pin D5 from driving to much current into the gate pin. R2 with 10k Ohms pulls the mosfet's gate pin low in case pin D5 of the Arduino is floating.
 
 ### ![Voltage Sensing](https://placehold.it/15/5a56ff/123456?text=+) Voltage Sensing
-This is simply a voltage divider which converts the batteries maximum voltage into the maximum voltage for the Arduino's ADC. In the case of a LiPo battery with a maximum of 12.6V if fully charged, we want 3.3V for the maximum output of the divider. Therefore, we need **33kOhms** for **R5** and **10kOhms** for **R6**. The output of the divider is connected to **A3** of the Arduino.
+This is simply a voltage divider which converts the batteries maximum voltage into the maximum voltage for the Arduino's ADC. In the case of a LiPo battery with a maximum of 12.6V if fully charged, we want 3.3V for the maximum output of the divider. Therefore, we need 33k Ohms for R5 and 10k Ohms for R6. The output of the divider is connected to A3 of the Arduino.
+
+### ![Push Button](https://placehold.it/15/f29611/00000?text=+) Push Button
+This is the button which is used to turn the heat control on. It has a pull down resistor R4 with 10k Ohms and is connected to pin D3 of the Arduino.
+
+### ![LED](https://placehold.it/15/009600/123456?text=+) LED
+Simply an LED with appropriate resistor R3 in series. I am using a red led with a 330 Ohms resistor.
+
+### ![MAX31865](https://placehold.it/15/b34996/00000?text=+) MAX31865
+The temperature sensing IC which is used to read the temperature values from the PT100. We are using a PT100, since it is smaller and therefore heats up faster. This is useful, since we want to control the temperature of the air flowing through the chamber as precise and quick as possible. The MAX31865 is connected to the hardware SPI of the Arduino. That is pin 11 (MISO) to SDO, pin 12 (MOSI) to SDI, pin 13 (SCK) to SCLK and pin 10 to CS
 
 # Building the case
 1. For the body, get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
