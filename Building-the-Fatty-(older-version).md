@@ -69,4 +69,4 @@ The complete schematics look like this:
 ![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/schematic.svg?sanitize=true)
 The circuit can be dividit in different sections:
 
-# ![Blabla](https://placehold.it/15/fbfa1c/000000?text=+) `Blabla`
+### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=+) Voltage Regulation
