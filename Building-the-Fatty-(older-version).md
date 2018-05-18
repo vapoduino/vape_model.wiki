@@ -33,6 +33,21 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 * HC-05 Bluetooth module (or a newer model) for bluetooth capabilites
 * 4 pin connector for programming and debugging the arduino in the closed case
 
+## Building the circuit
+The complete schematics look like this:
+![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)
+The circuit can be dividit in different sections:
+![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)
+
+### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=+) Voltage Regulation
+This section converts the input voltage coming from the battery into regulated 3.3V for the Arduino and the MAX31865. The MAX31865 can only be operated with 3.3V! As a regulator, I am using a 
+
+### ![Heat Control](https://placehold.it/15/ff0000/000000?text=+) Heat Control
+This section consists of the heating wire, the logic level mosfet (e.g. IRL-3803 or IRF3708) and two resistors: 
+
+### ![Voltage Sensing](https://placehold.it/15/5a56ff/123456?text=+) Voltage Sensing
+This is simply a voltage divider which converts the batteries maximum voltage into the maximum voltage for the Arduino's ADC. In the case of a LiPo battery with a maximum of 12.6V if fully charged, we want 3.3V for the maximum output of the divider. Therefore, we need **33kOhms** for **R5** and **10kOhms** for **R6**. The output of the divider is connected to **A3** of the Arduino.
+
 # Building the case
 1. For the body, get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
 ![step 1](https://github.com/acidg/vapoduino_fatty/raw/master/images/step_01.png)
@@ -63,15 +78,3 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 14. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
 ![Fitted Mesh](https://github.com/acidg/vapoduino_fatty/raw/master/images/mesh.jpg)
 15. Cut two pieces of the mesh. A rectangular one should fit over the hole from the herbs chamber to the mouthpiece and a circular one is put from the top over the heating chamber to keep herbs from falling down. You can see the meshes in the picture of the previous step.
-
-## Building the circuit
-The complete schematics look like this:
-![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)
-The circuit can be dividit in different sections:
-![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)
-
-### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=+) Voltage Regulation
-
-### ![Heat Control](https://placehold.it/15/ff0000/000000?text=+) Heat Control
-
-### ![Voltage Sensing](https://placehold.it/15/5a56ff/123456?text=+) Voltage Sensing
