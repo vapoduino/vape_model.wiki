@@ -67,4 +67,6 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 ## Building the circuit
 The complete schematics look like this:
 ![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/schematic.svg?sanitize=true)
-TODO
+The circuit can be dividit in different sections:
+
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Blabla`
