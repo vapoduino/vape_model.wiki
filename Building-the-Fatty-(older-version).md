@@ -35,9 +35,9 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 
 ## Building the circuit
 The complete schematics look like this:
-![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)
+[![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)
 The circuit can be dividit in different sections:
-![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)
+![Schematics Sections](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)
 
 ### ![Voltage Regulation](https://placehold.it/15/fbfa1c/000000?text=asdasdasd) Voltage Regulation
 This section converts the input voltage coming from the battery into regulated 3.3V for the Arduino and the MAX31865. The MAX31865 can only be operated with 3.3V! As a regulator, any positive 3.3V regulator capable of delivering 200mA and an input voltage of at least 13V can be used (e.g. the 3.3V version of LM1117).
