@@ -8,6 +8,6 @@ It features a simple Bluetooth connection and an app. It is quite easy to build 
 The new one can be found in this repository and is quite small, has an integrated battery and offers charging via USB. For now, it doesn't have Bluetooth capabilities and setting the temperature is not implemented yet. There are future plans to integrate this, though.
 
 ## Build Instructions
- TODO
+* [Fatty (older version)](https://github.com/acidg/vape_model/wiki/Building-the-Fatty-(older-version))
 ## User Guide
  TODO
