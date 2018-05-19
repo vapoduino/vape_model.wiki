@@ -56,7 +56,14 @@ This is the button which is used to turn the heat control on. It has a pull down
 Simply an LED with appropriate resistor R3 in series. I am using a red led with a 330 Ohms resistor.
 
 ### ![MAX31865](https://placehold.it/15/b34996/00000?text=+) MAX31865
-The temperature sensing IC which is used to read the temperature values from the PT100. We are using a PT100, since it is smaller and therefore heats up faster. This is useful, since we want to control the temperature of the air flowing through the chamber as precise and quick as possible. The MAX31865 is connected to the hardware SPI of the Arduino. That is pin 11 (MISO) to SDO, pin 12 (MOSI) to SDI, pin 13 (SCK) to SCLK and pin 10 to CS
+The temperature sensing IC which is used to read the temperature values from the PT100. We are using a PT100, since it is smaller and therefore heats up faster. This is useful, since we want to control the temperature of the air flowing through the chamber as precise and quick as possible. The MAX31865 is connected to the hardware SPI of the Arduino. 
+That is pin 11 (MISO) to SDO, pin 12 (MOSI) to SDI, pin 13 (SCK) to SCLK and pin 10 to CS.
+|  Arduino  | MAX31865 |
+|:---------:|:--------:|
+| 10        | CS       |
+| 11 (MISO) | SDO      |
+| 12 (MOSI) | SDI      |
+| 13 (SCK)  | SCLK     |
 
 # Building the case
 1. For the body, get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
