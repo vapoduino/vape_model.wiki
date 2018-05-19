@@ -13,7 +13,7 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 * 2mm nails for holding the heating wires
 * Stainless steel mesh (opening ~200µm, e.g. from a reusable coffee filter)
 * Metall or glas pipe for the mouthpiece
-* Nichrome wire (the thinner the better)
+* Nichrome wire, the thinner the better. I am using one with a diameter of 0.095mm and 153.8 Ohms per meter.
 
 ## Electronic parts
 * Arduino  Pro mini 16MHz or equivalent clone. I am running it on 3.3V, because the MAX31865 does not work with 5V.
@@ -110,4 +110,7 @@ The [Android app](https://github.com/acidg/vape_app) uses bluetooth for communic
 ![Fitted Mesh](https://github.com/acidg/vapoduino_fatty/raw/master/images/mesh.jpg)
 15. Cut two pieces of the mesh. A rectangular one should fit over the hole from the herbs chamber to the mouthpiece and a circular one is put from the top over the heating chamber to keep herbs from falling down. You can see the meshes in the picture of the previous step.
 
-# Assembling the Vaporizer
+# Winding the Coil for Heating
+This is the worst part of building the vaporizer, so take your time and be prepared :smile: 
+First, you need to get two times 5 pieces of nichrome wire. Each wire should consume about 500mA at 12.6V (25 Ohms). The wire I am using has 153.8 Ohms per meter, so I aimed for 6.1 cm of wire. Not here, that you will need some extra, since you have to wind them to fit the heating chamber. I used at least 2cm extra on each side. Now use a skewer, skrewdriver or something similar with a diameter of 2-4mm and wind 5 of the wires around, keeping them as parallel as possible:
+![Coil](https://github.com/acidg/vapoduino_fatty/raw/master/images/coil.jpg)
