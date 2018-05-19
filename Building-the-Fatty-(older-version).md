@@ -33,8 +33,9 @@ I built the fatty as a proof-of-concept. Therefore, I mainly used recycled parts
 * HC-05 Bluetooth module (or a newer model) for bluetooth capabilites
 * 4 pin connector for programming and debugging the arduino in the closed case
 
-## Building the circuit
-The complete schematics look like this:
+# Building the circuit
+## Schematics
+The complete schematic looks like this:
 [![Schematics](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic.svg?sanitize=true)
 The circuit can be divided in different sections:
 [![Schematics Sections](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)](https://raw.githubusercontent.com/acidg/vapoduino_fatty/master/images/schematic_sections.svg?sanitize=true)
@@ -56,7 +57,7 @@ This is the button which is used to turn the heat control on. It has a pull down
 Simply an LED with appropriate resistor R3 in series. I am using a red led with a 330 Ohms resistor.
 
 ### ![MAX31865](https://placehold.it/15/b34996/00000?text=+) MAX31865
-The temperature sensing IC which is used to read the temperature values from the PT100. We are using a PT100, since it is smaller and therefore heats up faster. This is useful, since we want to control the temperature of the air flowing through the chamber as precise and quick as possible. The MAX31865 is connected to the hardware SPI of the Arduino. The MAX31965 can only be driven by 3.3V!
+The temperature sensing IC which is used to read the temperature values from the PT100. We are using a PT100, since it is smaller and therefore heats up faster. This is useful, since we want to control the temperature of the air flowing through the chamber as precise and quick as possible. The MAX31865 is connected to the hardware SPI of the Arduino. The MAX31965 can only be driven by 3.3V! The PT100 is connected to FORCE- and RTDIN- on the one end, and to FORCE+ and RTDIN+ on the other end.
 
 | Arduino | MAX31865 |
 | --- | --- |
@@ -64,6 +65,17 @@ The temperature sensing IC which is used to read the temperature values from the
 | 11 (MISO) | SDO      |
 | 12 (MOSI) | SDI      |
 | 13 (SCK)  | SCLK     |
+
+## Connecting the Electronic Components
+Since this originally was the first running prototype and I wanted to share a version, which can be easily rebuilt, all electronic parts are inter-connected with wires instead of a single PCB.
+
+## Optional Components
+### Vibration Motor
+A vibration motor makes the unit much easier to use, since it can basically be used blind and gives more feedback than just the simple LED.
+To integrate it, a small vibration motor, which can be driven by 3.3V is needed. A good source is eBay. Also, to keep the current flow through the pins of the Arduino in its limits, a small logic level n-channel mosfet is needed. Simply connect the gate of the mosfet to pin 9 of the Arduino. The source pin of the mosfet is connected to ground, the drain to the ground of the vibration motor. The other pin of the vibration motor is connected to the 3.3V output of the voltage regulator.
+
+### Bluetooth Module
+The [Android app](https://github.com/acidg/vape_app) uses bluetooth for communication with the vaporizer. Therefore a bluetooth module is needed. I am using a HC-05 connected to pin 7 for TX and 8 for RX. Arduino's Software Serial library is used on the corresponding pins in the code.
 
 # Building the case
 1. For the body, get your piece of hard wood and cut it to about 80mm x 40mm x 25mm.
@@ -95,3 +107,5 @@ The temperature sensing IC which is used to read the temperature values from the
 14. Cut out a 50mm x 40mm piece of the acrylic glass, dry fit it on the top of the vaporizer and drill a hole for the screw which holds it over the herbs chamber.
 ![Fitted Mesh](https://github.com/acidg/vapoduino_fatty/raw/master/images/mesh.jpg)
 15. Cut two pieces of the mesh. A rectangular one should fit over the hole from the herbs chamber to the mouthpiece and a circular one is put from the top over the heating chamber to keep herbs from falling down. You can see the meshes in the picture of the previous step.
+
+# Assembling the Vaporizer
