@@ -56,7 +56,7 @@ This is the button which is used to turn the heat control on. It has a pull down
 Simply an LED with appropriate resistor R3 in series. I am using a red led with a 330 Ohms resistor.
 
 ### ![MAX31865](https://placehold.it/15/b34996/00000?text=+) MAX31865
-The temperature sensing IC which is used to read the temperature values from the PT100. We are using a PT100, since it is smaller and therefore heats up faster. This is useful, since we want to control the temperature of the air flowing through the chamber as precise and quick as possible. The MAX31865 is connected to the hardware SPI of the Arduino. 
+The temperature sensing IC which is used to read the temperature values from the PT100. We are using a PT100, since it is smaller and therefore heats up faster. This is useful, since we want to control the temperature of the air flowing through the chamber as precise and quick as possible. The MAX31865 is connected to the hardware SPI of the Arduino. The MAX31965 can only be driven by 3.3V!
 
 | Arduino | MAX31865 |
 | --- | --- |
