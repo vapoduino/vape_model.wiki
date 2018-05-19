@@ -68,6 +68,8 @@ The temperature sensing IC which is used to read the temperature values from the
 
 ## Connecting the Electronic Components
 Since this originally was the first running prototype and I wanted to share a version, which can be easily rebuilt, all electronic parts are inter-connected with wires instead of a single PCB.
+You can see a picture of my current electronics bay after a lot of prototyping and several years of usage here:
+![Electronics Bay](https://github.com/acidg/vapoduino_fatty/blob/master/images/electronics_bay.jpg?raw=true)
 
 ## Optional Components
 ### Vibration Motor
