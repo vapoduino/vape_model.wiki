@@ -112,5 +112,7 @@ The [Android app](https://github.com/acidg/vape_app) uses bluetooth for communic
 
 # Winding the Coil for Heating
 This is the worst part of building the vaporizer, so take your time and be prepared :smile: 
-First, you need to get two times 5 pieces of nichrome wire. Each wire should consume about 500mA at 12.6V (25 Ohms). The wire I am using has 153.8 Ohms per meter, so I aimed for 6.1 cm of wire. Not here, that you will need some extra, since you have to wind them to fit the heating chamber. I used at least 2cm extra on each side. Now use a skewer, skrewdriver or something similar with a diameter of 2-4mm and wind 5 of the wires around, keeping them as parallel as possible:
+First, you need to get two times 5 pieces of nichrome wire. Each wire should consume about 500mA at 12.6V (25 Ohms). The wire I am using has 153.8 Ohms per meter, so I aimed for 6.1 cm of wire. Not here, that you will need some extra, since you have to wind them to fit the heating chamber. I used at least 2cm extra on each side. Now use a skewer, skrewdriver or something similar with a diameter of 2-4mm and wind 5 of the wires around, keeping them as tight as possible:
+![Winding](https://github.com/acidg/vapoduino_fatty/raw/master/images/winding.jpg)
+Now the ends of the coil are connected to the nails as seen here:
 ![Coil](https://github.com/acidg/vapoduino_fatty/raw/master/images/coil.jpg)
