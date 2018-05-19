@@ -1,4 +1,4 @@
-This page contains the instructions for building the old model I made. Its source code and schematics can be found on [acidg/vapoduino_fatty](https://github.com/acidg/vapoduino_fatty).
+This page contains the instructions for building the old model I made. Its source code and schematics can be found on [acidg/vapoduino_fatty](https://github.com/acidg/vapoduino_fatty). This page tries to offer all the information needed to complete a build. However, lots of detail are left out, since the fatty only was a prototype and development is stopped. If you think something is missing, just open an issue [here](https://github.com/acidg/vape_model/issues/new).
 
 ![Fatty](https://github.com/acidg/vapoduino_fatty/raw/master/images/fatty.jpg)
 
